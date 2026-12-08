@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-24T11:49:52.148Z",
+  "generated_at": "2026-12-09T05:08:44.920Z",
   "items": {
     "math:12": {
       "kind": "math",
@@ -35,6 +35,19 @@
       "path": "math/0013-solving-linear-systems",
       "first_solved_at": "2026-10-24T11:49:51.068Z",
       "last_pushed_at": "2026-10-24T11:49:51.068Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-08T23:38:43.504Z",
+      "last_pushed_at": "2026-12-08T23:38:43.504Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
